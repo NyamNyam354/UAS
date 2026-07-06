@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import java.util.ArrayList;
 
-public class ewallet {
+public class reservasiHotel {
     static Scanner sc = new Scanner(System.in);
     static ArrayList<String> nama = new ArrayList<>();
     static ArrayList<String> nokamar = new ArrayList<>();
